@@ -1,0 +1,42 @@
+body{
+    background: lightblue;
+}
+p{
+    color: purple;
+    font-family: 'Courier New', Courier, monospace;
+}
+footer{
+    color: blanchedalmond;
+    background-color: black;
+    padding: 30px;
+    text-align: center;
+}
+nav ul li a{
+    display: block;
+    color:black;
+    text-align: left;
+    padding: 10px 11px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    background-color: firebrick;
+    border-radius: 50px;
+}
+h2{
+    color:forestgreen;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+h3{
+    color: darkmagenta;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;    
+}
+p{
+   color: brown;
+   text-align: center;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+img{
+    border-radius:10px;
+}
